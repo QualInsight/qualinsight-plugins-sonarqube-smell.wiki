@@ -9,5 +9,6 @@
   * [Maven dependency](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Maven-dependency)
   * [Code Smells Types](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Code-Smells-Types)
   * [Reporting Code Smells](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Reporting-Code-Smells)
+* [Example Results](Example-Results)
 * [Known Limitations](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Known-limitations)
 * [Contributing](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Contributing)
