@@ -1,0 +1,1 @@
+Due to [SONAR-8354](https://jira.sonarsource.com/browse/SONAR-8354), the custom widget provided by the `Code Smells` plugin can only be used if the version of SonarQube is lower than 6.2.
