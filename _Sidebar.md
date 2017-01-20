@@ -1,0 +1,8 @@
+### Table of Content
+
+* [Installation](Installation)
+* [Compatibility Matrix](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Requirements-and-Compatibility-Matrix)
+* [Configuration](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Configuration)
+* Usage
+* [Known Limitations](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Known-limitations)
+* [Contributing](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Contributing)
