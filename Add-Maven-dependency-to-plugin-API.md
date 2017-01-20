@@ -1,4 +1,4 @@
-In order to be able to use the `@Smell` and `@Smells` annotations, the following dependency must be added to your pom.xml file :
+In order to be able to use the `@Smell` and `@Smells` annotations in your code, the following dependency must be added to your pom.xml file :
 
 ```
 <dependency>
