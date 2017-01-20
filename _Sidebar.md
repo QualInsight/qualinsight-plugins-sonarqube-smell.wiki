@@ -1,5 +1,6 @@
 ### Table of Content
 
+* [Rationale](Rationale)
 * [Installation](Installation)
 * [Compatibility Matrix](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Requirements-and-Compatibility-Matrix)
 * [Configuration](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Configuration)
