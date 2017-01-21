@@ -8,4 +8,4 @@ _Note 2:_ If you decide to activate `Smell` rules in your profile, make sure to 
 
 ### Adding the Code Smells widget to your dashboard
 
-When using SonarQube < 6.0, you can add the `Code Smells` widget to your project or view dashboard.
+When using SonarQube < 6.2, you can add the `Code Smells` widget to your project or view dashboard.
