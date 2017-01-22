@@ -2,7 +2,7 @@
 
 > Why is the plugin called "Code Smells" ? 
 
-The plugin is named "Code Smells Plugin" as a reference to [Martin Fowler's blog article](https://martinfowler.com/bliki/CodeSmell.html) when version [`2.0.0`](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/releases/tag/qualinsight-plugins-sonarqube-smell-2.0.0) was released, i.e. on the 22nd of October 2015. 
+The plugin is named "Code Smells Plugin" since version [`2.0.0`](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/releases/tag/qualinsight-plugins-sonarqube-smell-2.0.0) was released, i.e. on the 22nd of October 2015. This name was chosen as a reference to [Martin Fowler's blog article](https://martinfowler.com/bliki/CodeSmell.html).
 
 > Isn't "Code Smells" a first class citizen of the SonarQube Quality Model ?
 
