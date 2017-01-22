@@ -31,3 +31,17 @@ Needless to say that I will work on this only if there is enough interest in suc
 > I added `@Smell`annotations to my code then analysed my project, however no new issues (or only some issues) are displayed in SonarQube. Why ?
 
 In order to have Code Smells issues created each time a `@Smell` annotation is detected, you have to add all checks part of the `Smells` repository to the quality profile used to analyse your project's code. 
+
+### Comparison with other tools
+
+> How does the Code Smells plugin compare with tools such as Gerrit?
+
+[Gerrit](https://www.gerritcodereview.com) is a great tool for integrating code reviews in your software lifecycle development. I definitively recommend using it. 
+
+With Gerrit, when a developer commits code, in fact he uploads it to Gerrit. There, the code is in "purgatory" waiting for a manual code review that will decide if the code's quality is good enough. Through a web user interface, Gerrit allows to ask questions, report issues and code smells, discuss them, and force developers to fix them before allowing Gerrit to effectively commit the code to your SCM. 
+
+But what happens if the code is already in your SCM and you want to review it? Gerrit does not support this kind of use case as the code has already been committed. Further, Gerrit does not keep any notion of required effort to fix a finding.
+
+The Code Smells plugin allows you to review code, evaluate related technical debt and commit the results of your review to the SCM. If you're using Gerrit, review's findings can be discussed before being committed to the SCM. Then reported code smells appear in SonarQube waiting for user actions and future refactoring. Scrum Masters, Project Managers, Architects and Developers can see in SonarQube reported code smells and related technical debt.
+
+Therefor, Code Smells plugin for SonarQube is complementary to Gerrit.
