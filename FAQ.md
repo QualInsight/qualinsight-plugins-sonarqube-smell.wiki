@@ -6,11 +6,9 @@ This name was chosen as a reference to [Martin Fowler's blog article](https://ma
 
 > Isn't "Code Smells" a first class citizen of the SonarQube Quality Model ?
 
-Yes it is. However, it is [Martin Fowler](https://martinfowler.com) who democratised the `Code Smell` term and defined it as a _surface indication that usually corresponds to a deeper problem in the system_ in his [Code Smell](https://martinfowler.com/bliki/CodeSmell.html) blog post written the 9th of February 2006.
+Yes it is. 
 
-The "Code Smells Plugin" has this name since version [`2.0.0`](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/releases/tag/qualinsight-plugins-sonarqube-smell-2.0.0), i.e. since the 22nd of October 2015. 
-
-SonarSource started using the `Code Smell` term when they released the [SonarQube quality model](https://blog.sonarsource.com/bugs-and-vulnerabilities-are-1st-class-citizens-in-sonarqube-quality-model-along-with-code-smells/) in June 2016 as a part of SonarQube 5.5. Until then they were using the SQALE quality model which does not make any reference to `Code Smells`.
+However, it is [Martin Fowler](https://martinfowler.com) who democratised the `Code Smell` term and defined it as a _surface indication that usually corresponds to a deeper problem in the system_ in his [Code Smell](https://martinfowler.com/bliki/CodeSmell.html) blog post written the 9th of February 2006. The "Code Smells Plugin" has this name since version [`2.0.0`](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/releases/tag/qualinsight-plugins-sonarqube-smell-2.0.0), i.e. since the 22nd of October 2015. SonarSource started using the `Code Smell` term when they released the [SonarQube quality model](https://blog.sonarsource.com/bugs-and-vulnerabilities-are-1st-class-citizens-in-sonarqube-quality-model-along-with-code-smells/) in June 2016 as a part of SonarQube 5.5. Until then they were using the SQALE quality model which does not make any reference to `Code Smells`.
 
 In other words SonarQube started using the "Code Smell" term in its Quality Model around 8 months after I released the plugin under the name "Code Smells Plugin" and almost 10 years and a half after Martin Fowler wrote his blog post. 
 
