@@ -12,4 +12,4 @@
   * [Example Results](Example-Results)
 * [Known Limitations](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Known-limitations)
 * [FAQ](FAQ)
-* [Contributing](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Contributing)
+* [Contributing](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki)
