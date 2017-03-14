@@ -9,4 +9,4 @@ If you want to know how to use the plugin, please read first the [how does it wo
 
 There are unfortunately some [known limitations](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Known-limitations). Make sure to read them before using the plugin. This may help you not waste your time.
 
-Last but not least feel free to [contribute](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/wiki/Contributing) to the project and thank you to [all past contributors](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/graphs/contributors)!
+Last but not least feel free to [contribute](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki) to the project and thank you to [all past contributors](https://github.com/QualInsight/qualinsight-plugins-sonarqube-smell/graphs/contributors)!
